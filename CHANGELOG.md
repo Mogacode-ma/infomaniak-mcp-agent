@@ -6,6 +6,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [0.16.0] - 2026-12-10
+
 ### Added — PHP version tools (78 → 80 tools)
 
 - `infomaniak_get_php_version` (read-only, public Bearer API): returns the
